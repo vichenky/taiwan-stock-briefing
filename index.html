@@ -2,1085 +2,1064 @@
 <html lang="zh-TW">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-<title>台股早報 · 2026年4月19日</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>台股早報 · 2026年4月21日</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&family=Noto+Sans+TC:wght@300;400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap');
+  :root {
+    --bg: #f5f6fa;
+    --card: #ffffff;
+    --border: #e8eaf0;
+    --shadow: rgba(0,0,0,0.06);
+    --accent: #1a56db;
+    --accent-light: #eff4ff;
+    --green: #0a7a45;
+    --green-bg: #ecfdf5;
+    --red: #c0392b;
+    --red-bg: #fef2f2;
+    --yellow: #b45309;
+    --yellow-bg: #fffbeb;
+    --text-main: #1a1f36;
+    --text-sub: #6b7280;
+    --text-light: #9ca3af;
+    --gold: #d97706;
+    --gold-bg: #fef3c7;
+  }
 
-:root {
-  --bg: #f4f6fb;
-  --white: #ffffff;
-  --border: #e2e6f0;
-  --border2: #c8d0e4;
-  --text: #1a1d2e;
-  --muted: #586080;
-  --dim: #9aa0b8;
-  --up: #0a9248;
-  --up-bg: #e8f7ef;
-  --down: #cc2535;
-  --down-bg: #fdf0f1;
-  --warn: #a06800;
-  --warn-bg: #fff7e0;
-  --blue: #1860c8;
-  --blue-bg: #e8f0fc;
-  --purple: #6030b0;
-  --purple-bg: #f0eafb;
-  --teal: #0a7060;
-  --teal-bg: #e6f5f2;
-  --gold: #9a7000;
-  --gold-bg: #fdf3d8;
-  --shadow-sm: 0 1px 3px rgba(0,0,0,0.07), 0 0 0 1px rgba(0,0,0,0.04);
-  --shadow: 0 2px 8px rgba(0,0,0,0.08), 0 0 0 1px rgba(0,0,0,0.04);
-  --radius: 14px;
-  --radius-sm: 8px;
-  --tab-height: 62px;
-  --header-height: 58px;
-  --font-base: 16px;
-}
+  * { box-sizing: border-box; margin: 0; padding: 0; }
 
-* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  body {
+    background: var(--bg);
+    font-family: 'Noto Sans TC', sans-serif;
+    color: var(--text-main);
+    font-size: 14px;
+    line-height: 1.7;
+    padding-bottom: 40px;
+  }
 
-html, body {
-  height: 100%;
-  font-family: 'Noto Sans TC', system-ui, sans-serif;
-  background: var(--bg);
-  color: var(--text);
-  font-size: var(--font-base);
-  line-height: 1.65;
-  overflow: hidden;
-}
+  /* HEADER */
+  .header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 60%, #1a56db 100%);
+    color: white;
+    padding: 24px 20px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.04);
+  }
+  .header-date {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.6);
+    margin-bottom: 6px;
+  }
+  .header-title {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 4px;
+  }
+  .header-sub {
+    font-size: 12px;
+    color: rgba(255,255,255,0.65);
+  }
+  .market-pulse {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 16px;
+    flex-wrap: wrap;
+  }
+  .pulse-chip {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 12px;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .pulse-chip.up { color: #4ade80; }
+  .pulse-chip.down { color: #f87171; }
 
-/* ─── TOP HEADER ─── */
-.top-header {
-  position: fixed; top: 0; left: 0; right: 0;
-  height: var(--header-height);
-  background: #fff;
-  border-bottom: 1px solid var(--border);
-  box-shadow: 0 1px 6px rgba(0,0,0,0.07);
-  display: flex; align-items: center; padding: 0 16px;
-  gap: 12px; z-index: 100;
-}
-.logo {
-  width: 36px; height: 36px; border-radius: 9px; flex-shrink: 0;
-  background: linear-gradient(135deg, #1860c8, #6030b0);
-  display: flex; align-items: center; justify-content: center;
-  font-size: 16px; font-weight: 700; color: #fff;
-}
-.header-info { flex: 1; min-width: 0; }
-.header-title { font-size: 15px; font-weight: 700; }
-.header-sub { font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.mood-badge {
-  flex-shrink: 0;
-  font-size: 11px; font-weight: 700;
-  padding: 4px 10px; border-radius: 20px;
-  background: var(--warn-bg); color: var(--warn); border: 1px solid #f0d060;
-}
+  /* LAYOUT */
+  .container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 16px;
+  }
 
-/* ─── MOOD BANNER ─── */
-.mood-banner {
-  position: fixed;
-  top: var(--header-height); left: 0; right: 0;
-  background: linear-gradient(90deg, #fff8e0, #fff2f2);
-  border-bottom: 2px solid #f0c050;
-  padding: 8px 16px;
-  font-size: 13px; color: #7a5000; line-height: 1.5;
-  z-index: 99;
-}
-.mood-banner strong { color: #9a3020; }
-.banner-height { height: 40px; } /* approximate; JS adjusts */
+  /* SECTION TITLES */
+  .section-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 24px 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .icon { font-size: 18px; }
+  .section-title h2 {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text-main);
+  }
+  .section-title .badge {
+    margin-left: auto;
+    background: var(--accent-light);
+    color: var(--accent);
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-weight: 600;
+  }
 
-/* ─── TAB VIEWPORT ─── */
-.tab-viewport {
-  position: fixed;
-  top: 0; left: 0; right: 0; bottom: var(--tab-height);
-  overflow: hidden;
-}
-.tab-slider {
-  display: flex;
-  height: 100%;
-  transition: transform 0.32s cubic-bezier(0.4,0,0.2,1);
-  will-change: transform;
-}
-.tab-page {
-  flex: 0 0 100vw;
-  width: 100vw;
-  height: 100%;
-  overflow-y: auto;
-  -webkit-overflow-scrolling: touch;
-  padding: calc(var(--header-height) + 42px) 14px calc(var(--tab-height) + 16px);
-}
+  /* CARDS */
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 8px var(--shadow);
+  }
+  .card-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text-sub);
+    letter-spacing: 0.5px;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+  }
 
-/* ─── BOTTOM TAB BAR ─── */
-.tab-bar {
-  position: fixed; bottom: 0; left: 0; right: 0;
-  height: var(--tab-height);
-  background: #fff;
-  border-top: 1px solid var(--border);
-  box-shadow: 0 -2px 12px rgba(0,0,0,0.07);
-  display: flex; z-index: 100;
-}
-.tab-item {
-  flex: 1; display: flex; flex-direction: column;
-  align-items: center; justify-content: center; gap: 3px;
-  cursor: pointer; padding: 6px 2px;
-  transition: background 0.15s;
-  -webkit-user-select: none; user-select: none;
-}
-.tab-item:active { background: var(--bg); }
-.tab-icon { font-size: 20px; line-height: 1; }
-.tab-label { font-size: 10px; font-weight: 600; color: var(--dim); letter-spacing: 0.3px; }
-.tab-item.active .tab-label { color: var(--blue); }
-.tab-indicator {
-  position: fixed; bottom: var(--tab-height); left: 0; height: 3px;
-  background: var(--blue); border-radius: 2px 2px 0 0;
-  transition: transform 0.32s cubic-bezier(0.4,0,0.2,1), width 0.2s;
-  z-index: 101;
-}
+  /* NUMBERS */
+  .num-up { color: var(--green); font-weight: 700; }
+  .num-down { color: var(--red); font-weight: 700; }
+  .num-neutral { color: var(--text-sub); font-weight: 600; }
 
-/* ─── SHARED CARD STYLES ─── */
-.card {
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 18px 16px;
-  margin-bottom: 14px;
-  box-shadow: var(--shadow-sm);
-}
-.card-title {
-  font-size: 11px; font-weight: 700;
-  letter-spacing: 1.2px; text-transform: uppercase;
-  color: var(--muted); margin-bottom: 14px;
-  display: flex; align-items: center; gap: 8px;
-}
-.card-title::before {
-  content: ''; width: 3px; height: 14px;
-  background: var(--blue); border-radius: 2px;
-}
-.divider { height: 1px; background: var(--border); margin: 14px 0; }
+  /* INDEX GRID */
+  .index-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  @media (min-width: 500px) {
+    .index-grid { grid-template-columns: repeat(4, 1fr); }
+  }
+  .index-box {
+    background: var(--bg);
+    border-radius: 10px;
+    padding: 12px;
+    text-align: center;
+    border: 1px solid var(--border);
+  }
+  .index-box .name { font-size: 11px; color: var(--text-sub); margin-bottom: 4px; }
+  .index-box .value {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 2px;
+  }
+  .index-box .change { font-size: 12px; }
 
-/* ─── INDEX CARDS ─── */
-.index-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.idx-card {
-  background: var(--bg);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-  padding: 12px 13px;
-}
-.idx-card.hl { border-color: #a0c0f5; background: var(--blue-bg); }
-.idx-card.gold { border-color: #e0c060; background: var(--gold-bg); }
-.idx-name { font-size: 11px; color: var(--muted); margin-bottom: 3px; }
-.idx-val { font-family: 'JetBrains Mono', monospace; font-size: 19px; font-weight: 700; }
-.idx-chg { font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 600; margin-top: 2px; }
-.idx-note { font-size: 11px; color: var(--muted); margin-top: 5px; padding-top: 5px; border-top: 1px solid var(--border); }
-.up { color: var(--up); }
-.down { color: var(--down); }
-.flat { color: var(--dim); }
+  /* VIX BAR */
+  .vix-meter {
+    margin-top: 12px;
+    background: #f1f5f9;
+    border-radius: 8px;
+    padding: 10px 12px;
+  }
+  .vix-bar-track {
+    height: 8px;
+    background: linear-gradient(to right, #22c55e 0%, #facc15 50%, #ef4444 100%);
+    border-radius: 999px;
+    position: relative;
+    margin: 8px 0;
+  }
+  .vix-needle {
+    position: absolute;
+    top: -3px;
+    width: 14px;
+    height: 14px;
+    background: #0f172a;
+    border-radius: 50%;
+    border: 2px solid white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    transform: translateX(-50%);
+  }
+  .vix-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    color: var(--text-light);
+    font-family: 'JetBrains Mono', monospace;
+  }
 
-/* ─── EXPLAIN BOX ─── */
-.explain {
-  background: var(--blue-bg);
-  border-left: 3px solid var(--blue);
-  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-  padding: 10px 12px;
-  margin-bottom: 13px;
-  font-size: 14px;
-  color: #1a3870;
-  line-height: 1.7;
-}
-.explain strong { color: var(--blue); }
+  /* TAIEX MAIN */
+  .taiex-main {
+    text-align: center;
+    padding: 16px;
+    background: linear-gradient(135deg, #f8faff, #eff4ff);
+    border-radius: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #c7d7fd;
+  }
+  .taiex-value {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--text-main);
+    margin: 4px 0;
+  }
+  .taiex-change {
+    font-size: 16px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 999px;
+    display: inline-block;
+    margin-top: 2px;
+  }
+  .up-bg { background: var(--green-bg); color: var(--green); }
+  .down-bg { background: var(--red-bg); color: var(--red); }
 
-/* ─── INDUSTRY BLOCK ─── */
-.industry {
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-  margin-bottom: 14px; overflow: hidden;
-}
-.ind-head {
-  display: flex; align-items: center; gap: 8px;
-  padding: 11px 14px;
-  background: var(--bg);
-  border-bottom: 1px solid var(--border);
-}
-.tag {
-  font-size: 11px; font-weight: 700;
-  padding: 2px 8px; border-radius: 20px;
-}
-.t-hot { background: #ffeae8; color: #c01828; border: 1px solid #f8b0b5; }
-.t-focus { background: var(--blue-bg); color: var(--blue); border: 1px solid #a8c8f5; }
-.t-watch { background: var(--warn-bg); color: var(--warn); border: 1px solid #f0d060; }
-.t-gold { background: var(--gold-bg); color: var(--gold); border: 1px solid #e0c060; }
-.t-geo { background: #ffeef5; color: #b02060; border: 1px solid #f0a8c8; }
-.ind-title { font-size: 15px; font-weight: 700; }
-.ind-body { padding: 13px 14px; }
-.ind-desc { font-size: 14px; line-height: 1.75; margin-bottom: 12px; }
-.term {
-  background: var(--purple-bg); color: var(--purple);
-  font-size: 12px; font-weight: 600;
-  padding: 1px 5px; border-radius: 4px; margin: 0 1px;
-}
+  /* SIGNAL BADGE */
+  .signal {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 6px;
+  }
+  .signal-bull { background: var(--green-bg); color: var(--green); border: 1px solid #86efac; }
+  .signal-bear { background: var(--red-bg); color: var(--red); border: 1px solid #fca5a5; }
+  .signal-caution { background: var(--yellow-bg); color: var(--yellow); border: 1px solid #fcd34d; }
 
-/* ─── STOCK TABLE ─── */
-.stk-table { width: 100%; border-collapse: collapse; font-size: 14px; }
-.stk-table th {
-  font-size: 11px; color: var(--dim); font-weight: 600;
-  text-align: left; padding: 6px 8px;
-  background: var(--bg); border-bottom: 1px solid var(--border);
-}
-.stk-table th.r { text-align: right; }
-.stk-table td { padding: 10px 8px; border-bottom: 1px solid var(--border); }
-.stk-table tr:last-child td { border-bottom: none; }
-.stk-code { font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--blue); font-size: 13px; }
-.stk-sub { font-size: 12px; color: var(--dim); margin-top: 2px; }
-.stk-price { text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 600; }
-.stk-chg { text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 14px; }
-.stk-why { text-align: right; font-size: 12px; color: var(--muted); }
+  /* INSTITUTION TABLE */
+  .inst-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    margin-top: 8px;
+  }
+  .inst-table th {
+    background: #f8fafc;
+    padding: 8px 10px;
+    text-align: left;
+    font-size: 11px;
+    color: var(--text-sub);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid var(--border);
+  }
+  .inst-table td {
+    padding: 9px 10px;
+    border-bottom: 1px solid #f1f5f9;
+  }
+  .inst-table tr:last-child td { border-bottom: none; }
+  .inst-name { font-weight: 700; }
 
-/* ─── VIX ─── */
-.vix-row { display: flex; align-items: center; gap: 16px; }
-.vix-num { font-family: 'JetBrains Mono', monospace; font-size: 40px; font-weight: 700; color: var(--warn); flex-shrink: 0; }
-.vix-bar-wrap { flex: 1; }
-.vix-label { font-size: 12px; color: var(--warn); margin-bottom: 6px; font-weight: 600; }
-.vix-bar { height: 8px; background: linear-gradient(90deg, #0a9248 0%, #f5b840 55%, #cc2535 100%); border-radius: 4px; position: relative; }
-.vix-needle { width: 3px; height: 18px; background: #222; border-radius: 2px; position: absolute; top: -5px; left: 62%; transform: translateX(-50%); }
-.vix-zones { display: flex; justify-content: space-between; font-size: 11px; color: var(--dim); margin-top: 5px; }
-.vix-explain { font-size: 13px; color: var(--muted); margin-top: 10px; line-height: 1.65; }
+  /* SECTOR CARDS */
+  .sector-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-bottom: 14px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px var(--shadow);
+  }
+  .sector-header {
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  .sector-icon { font-size: 20px; }
+  .sector-name { font-weight: 700; font-size: 15px; }
+  .sector-body { padding: 12px 16px; }
+  .sector-desc { font-size: 13px; color: var(--text-sub); margin-bottom: 10px; line-height: 1.7; }
 
-/* ─── CHIPS TABLE ─── */
-.chips { width: 100%; border-collapse: collapse; font-size: 14px; }
-.chips th {
-  font-size: 11px; color: var(--dim); font-weight: 600;
-  text-align: left; padding: 7px 10px;
-  background: var(--bg); border-bottom: 1px solid var(--border);
-}
-.chips th.r { text-align: right; }
-.chips td { padding: 12px 10px; border-bottom: 1px solid var(--border); }
-.chips tr:last-child td { border-bottom: none; }
-.c-buy { color: var(--up); font-family: 'JetBrains Mono', monospace; font-weight: 700; text-align: right; font-size: 15px; }
-.c-sell { color: var(--down); font-family: 'JetBrains Mono', monospace; font-weight: 700; text-align: right; font-size: 15px; }
-.c-name { font-weight: 600; font-size: 15px; }
-.c-sub { font-size: 12px; color: var(--dim); margin-top: 2px; }
+  .stock-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+    margin-bottom: 10px;
+  }
+  .stock-table th {
+    background: #f8fafc;
+    padding: 6px 8px;
+    text-align: left;
+    color: var(--text-sub);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid var(--border);
+  }
+  .stock-table td {
+    padding: 7px 8px;
+    border-bottom: 1px solid #f8fafc;
+    vertical-align: middle;
+  }
+  .stock-table tr:last-child td { border-bottom: none; }
+  .stock-code { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--text-sub); }
+  .stock-name { font-weight: 600; }
+  .pct-bar {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .bar-fill {
+    height: 6px;
+    border-radius: 3px;
+    min-width: 4px;
+  }
 
-/* ─── TAIEX ─── */
-.taiex-row { display: flex; align-items: flex-end; gap: 14px; margin-bottom: 14px; flex-wrap: wrap; }
-.taiex-num { font-family: 'JetBrains Mono', monospace; font-size: 46px; font-weight: 700; color: var(--down); line-height: 1; }
-.taiex-meta { padding-bottom: 4px; }
-.taiex-chg { font-family: 'JetBrains Mono', monospace; font-size: 17px; font-weight: 600; }
-.taiex-sub { font-size: 13px; color: var(--dim); margin-top: 3px; }
+  /* INFO BOX */
+  .info-box {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    padding: 10px 12px;
+    margin: 10px 0;
+    font-size: 12px;
+    color: #1e40af;
+    line-height: 1.7;
+  }
+  .info-box strong { display: block; margin-bottom: 3px; font-size: 12px; }
 
-/* ─── PICK CARD ─── */
-.pick {
-  background: var(--bg); border: 1px solid var(--border);
-  border-radius: var(--radius-sm); padding: 14px 15px; margin-bottom: 12px;
-}
-.pick-head { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 10px; }
-.pick-code { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--blue); }
-.pick-name { font-size: 15px; font-weight: 700; margin-top: 2px; }
-.pick-badge { font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 6px; flex-shrink: 0; margin-left: 8px; margin-top: 2px; background: var(--warn-bg); color: var(--warn); border: 1px solid #f0d060; }
-.bars { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
-.bar-row { display: flex; align-items: center; gap: 8px; font-size: 12px; }
-.bar-lbl { color: var(--dim); width: 54px; }
-.bar-bg { flex: 1; height: 5px; background: var(--border); border-radius: 3px; }
-.bar-fill { height: 100%; border-radius: 3px; }
-.pick-why { font-size: 13px; color: var(--muted); line-height: 1.7; padding-top: 10px; border-top: 1px solid var(--border); }
+  /* GOLD BOX */
+  .gold-box {
+    background: var(--gold-bg);
+    border: 1px solid #fcd34d;
+    border-left: 3px solid var(--gold);
+    border-radius: 0 8px 8px 0;
+    padding: 10px 12px;
+    margin: 10px 0;
+    font-size: 12px;
+    color: #78350f;
+  }
 
-/* ─── MEMO ITEM ─── */
-.memo { display: flex; gap: 12px; padding: 13px 0; border-bottom: 1px solid var(--border); }
-.memo:last-child { border-bottom: none; }
-.memo-n {
-  width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
-  background: var(--blue-bg); border: 1px solid #a8c8f5;
-  color: var(--blue); font-size: 12px; font-weight: 700;
-  display: flex; align-items: center; justify-content: center; margin-top: 1px;
-}
-.memo strong { font-size: 15px; font-weight: 700; display: block; margin-bottom: 4px; }
-.memo p { font-size: 13px; color: var(--muted); line-height: 1.7; }
+  /* STRATEGY CARDS */
+  .strategy-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .filter-box {
+    background: var(--bg);
+    border-radius: 10px;
+    padding: 12px;
+    border: 1px solid var(--border);
+  }
+  .filter-box .filter-title {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--text-sub);
+    margin-bottom: 6px;
+  }
+  .filter-box .filter-body { font-size: 12px; line-height: 1.7; }
 
-/* ─── LEARN BOX ─── */
-.learn {
-  background: var(--purple-bg); border: 1px solid #d0b0f5;
-  border-radius: var(--radius-sm); padding: 14px 15px; margin-top: 14px;
-}
-.learn h4 { font-size: 13px; color: var(--purple); font-weight: 700; margin-bottom: 7px; }
-.learn p { font-size: 13px; color: #3a2060; line-height: 1.75; }
-.learn strong { color: var(--purple); }
+  /* WATCHLIST */
+  .watchlist-item {
+    background: var(--bg);
+    border-radius: 10px;
+    padding: 12px;
+    margin-bottom: 8px;
+    border: 1px solid var(--border);
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 10px;
+    align-items: start;
+  }
+  .wl-code {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    font-weight: 700;
+    background: var(--accent-light);
+    color: var(--accent);
+    padding: 4px 8px;
+    border-radius: 6px;
+    white-space: nowrap;
+    text-align: center;
+    min-width: 60px;
+  }
+  .wl-name { font-weight: 700; font-size: 13px; }
+  .wl-reason { font-size: 12px; color: var(--text-sub); margin-top: 2px; line-height: 1.6; }
+  .wl-score { text-align: right; }
+  .wl-label {
+    font-size: 10px;
+    padding: 3px 8px;
+    border-radius: 999px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
 
-/* ─── EVENT CARD ─── */
-.event {
-  border: 1px solid var(--border); border-radius: var(--radius-sm);
-  margin-bottom: 14px; overflow: hidden;
-}
-.ev-head {
-  display: flex; align-items: center; gap: 10px;
-  padding: 11px 14px; background: var(--bg);
-  border-bottom: 1px solid var(--border);
-}
-.ev-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
-.d-red { background: var(--down); }
-.d-blue { background: var(--blue); }
-.d-yellow { background: var(--warn); }
-.d-pink { background: #c03080; }
-.ev-title { font-size: 14px; font-weight: 700; flex: 1; }
-.ev-when { font-size: 11px; color: var(--dim); white-space: nowrap; }
-.ev-body { padding: 13px 14px; }
-.ev-detail { font-size: 13px; color: var(--text); line-height: 1.75; margin-bottom: 10px; }
-.impact {
-  padding: 10px 13px; border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-  font-size: 13px; line-height: 1.75;
-}
-.imp-yellow { background: #fffbe8; border-left: 3px solid var(--warn); color: #7a5000; }
-.imp-blue { background: var(--blue-bg); border-left: 3px solid var(--blue); color: #1a3870; }
-.imp-red { background: var(--down-bg); border-left: 3px solid var(--down); color: #8a1520; }
-.imp-pink { background: #fff0f8; border-left: 3px solid #c03080; color: #801040; }
-.impact strong { font-weight: 700; }
+  /* MEMO */
+  .memo-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 8px;
+    align-items: flex-start;
+  }
+  .memo-num {
+    background: var(--accent);
+    color: white;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .memo-text { font-size: 13px; line-height: 1.7; }
 
-/* ─── ALERT / SUMMARY BOXES ─── */
-.alert-red {
-  background: var(--down-bg); border: 1px solid #f5b0b5;
-  border-radius: var(--radius-sm); padding: 10px 13px; margin-bottom: 13px;
-  font-size: 14px; color: var(--down); line-height: 1.6;
-}
-.alert-warn {
-  background: var(--warn-bg); border: 1px solid #f0d060;
-  border-radius: var(--radius-sm); padding: 10px 13px;
-  font-size: 14px; color: var(--warn); line-height: 1.6;
-}
-.strategy-box {
-  background: var(--warn-bg); border: 1px solid #f0d060;
-  border-radius: var(--radius-sm); padding: 14px;
-  text-align: center; margin-top: 14px;
-}
-.strategy-box strong { font-size: 16px; color: var(--warn); display: block; margin-bottom: 4px; }
-.strategy-box p { font-size: 13px; color: var(--muted); }
-.check-list { display: flex; flex-direction: column; gap: 7px; margin-bottom: 14px; }
-.ck { display: flex; gap: 9px; font-size: 14px; }
-.ck-ok { color: var(--up); font-size: 16px; flex-shrink: 0; }
-.ck-no { color: var(--down); font-size: 16px; flex-shrink: 0; }
+  /* EVENTS */
+  .event-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-bottom: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px var(--shadow);
+  }
+  .event-header {
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  .event-date {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    background: var(--accent-light);
+    color: var(--accent);
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-weight: 600;
+  }
+  .event-title-text { font-weight: 700; font-size: 14px; }
+  .event-body { padding: 12px 14px; font-size: 13px; color: var(--text-sub); line-height: 1.8; }
+  .impact-box {
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    border-left: 3px solid #ea580c;
+    border-radius: 0 8px 8px 0;
+    padding: 10px 12px;
+    margin-top: 10px;
+    font-size: 12px;
+    color: #7c2d12;
+  }
+  .impact-box strong { display: block; color: #ea580c; margin-bottom: 4px; font-size: 12px; }
 
-/* ─── GOLD ─── */
-.gold-big { font-family: 'JetBrains Mono', monospace; font-size: 40px; font-weight: 700; color: var(--gold); }
-.gold-chg { font-family: 'JetBrains Mono', monospace; font-size: 15px; font-weight: 600; color: var(--up); }
+  /* DISCLAIMER */
+  .disclaimer {
+    margin-top: 24px;
+    padding: 12px 16px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 11px;
+    color: var(--text-light);
+    text-align: center;
+    line-height: 1.7;
+  }
 
-/* ─── WEEKEND SENSOR ─── */
-.weekend-box {
-  background: #f8f5ff; border: 1px solid #d0b0f5;
-  border-radius: var(--radius-sm); padding: 14px;
-  font-size: 13px; color: #3a2060; line-height: 1.75;
-  margin-bottom: 13px;
-}
-.weekend-box strong { color: var(--purple); }
-.adr-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
-.adr-card {
-  background: #fff; border: 1px solid var(--border);
-  border-radius: var(--radius-sm); padding: 10px 12px;
-}
-.adr-name { font-size: 12px; color: var(--muted); margin-bottom: 4px; }
-.adr-val { font-family: 'JetBrains Mono', monospace; font-size: 17px; font-weight: 700; }
-.adr-chg { font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 600; margin-top: 2px; }
+  /* SENTIMENT TAG */
+  .sentiment-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 10px 0;
+    flex-wrap: wrap;
+  }
+  .sentiment-label { font-size: 12px; color: var(--text-sub); }
+  .sentiment-tag {
+    font-size: 14px;
+    font-weight: 700;
+    padding: 3px 12px;
+    border-radius: 999px;
+  }
 
-/* ─── PAGE FADE ─── */
-.tab-page { animation: none; }
-.section-gap { height: 8px; }
-
-/* ─── DISCLAIMER ─── */
-.disclaimer {
-  font-size: 12px; color: var(--dim);
-  text-align: center; padding: 10px 0 20px;
-  line-height: 1.6;
-}
-
-@media (min-width: 700px) {
-  :root { --font-base: 16px; }
-  .tab-page { padding-left: 24px; padding-right: 24px; }
-}
+  /* MOBILE */
+  @media (max-width: 480px) {
+    .strategy-grid { grid-template-columns: 1fr; }
+    .index-grid { grid-template-columns: repeat(2, 1fr); }
+    .watchlist-item { grid-template-columns: 1fr; }
+    .wl-score { text-align: left; }
+  }
 </style>
 </head>
 <body>
 
-<!-- TOP HEADER -->
-<header class="top-header">
-  <div class="logo">台</div>
-  <div class="header-info">
-    <div class="header-title">台股投資早報</div>
-    <div class="header-sub">2026年4月19日（週日）· 數據日：4/17（五）</div>
+<!-- ====== HEADER ====== -->
+<div class="header">
+  <div class="header-date">📈 TAIWAN MARKET BRIEFING</div>
+  <div class="header-title">台股早報</div>
+  <div class="header-sub">2026年4月21日（週二）· 08:00 AM</div>
+  <div class="market-pulse">
+    <span class="pulse-chip up">DOW ▲ 1.79%</span>
+    <span class="pulse-chip up">SOX ▲ 2.43%</span>
+    <span class="pulse-chip up">台股 36,958</span>
+    <span class="pulse-chip">黃金 $4,829</span>
+    <span class="pulse-chip">台幣 31.53</span>
   </div>
-  <div class="mood-badge">謹慎觀望</div>
-</header>
-
-<!-- MOOD BANNER -->
-<div class="mood-banner" id="moodBanner">
-  ⚠️ <strong>法人三路齊賣140億、台積電ADR跌3.1%、川普關稅持續衝擊全球市場情緒</strong>
 </div>
 
-<!-- TAB INDICATOR -->
-<div class="tab-indicator" id="tabIndicator"></div>
+<div class="container">
 
-<!-- TAB VIEWPORT + PAGES -->
-<div class="tab-viewport" id="tabViewport">
-<div class="tab-slider" id="tabSlider">
+<!-- ====== SECTION 1: 國際產業情勢 ====== -->
+<div class="section-title">
+  <span class="icon">🔥</span>
+  <h2>國際產業情勢</h2>
+  <span class="badge">今日最熱</span>
+</div>
 
-  <!-- ════════════════════════════ PAGE 0: 產業情勢 ════════════════════════════ -->
-  <div class="tab-page" id="page0">
-
-    <!-- AI 伺服器 -->
-    <div class="card">
-    <div class="industry">
-      <div class="ind-head">
-        <span class="tag t-hot">本週最熱</span>
-        <span class="ind-title">AI 伺服器供應鏈重組</span>
-      </div>
-      <div class="ind-body">
-        <div class="explain">
-          💡 <strong>什麼是 AI 伺服器供應鏈？</strong><br>
-          AI 要運算需要強大電腦（「伺服器」），核心是晶片（如輝達 GPU）。從晶片設計→製造（台積電）→封裝（日月光）→組裝成伺服器（緯穎），整條生產鏈就是「供應鏈」。台灣是這條鏈的核心角色。
-        </div>
-        <div class="ind-desc">
-          AMD 本週大漲 <span class="term">+7.8%</span>，AI 算力需求強勁確認。資金出現<span class="term">板塊輪動</span>（資金從台積電代工端移往 IC 設計端）。微軟 Azure AI 訂單持續成長，帶動整條伺服器供應鏈升溫。
-        </div>
-        <table class="stk-table">
-          <thead>
-            <tr><th>代號 / 名稱</th><th class="r">昨收</th><th class="r">漲跌</th><th class="r">觀察重點</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><div class="stk-code">2330 台積電</div><div class="stk-sub">AI晶片最大代工</div></td>
-              <td class="stk-price">2,085</td>
-              <td class="stk-chg down">▼ -1.4%</td>
-              <td class="stk-why">財報後獲利了結</td>
-            </tr>
-            <tr>
-              <td><div class="stk-code">6669 緯穎</div><div class="stk-sub">AI伺服器組裝</div></td>
-              <td class="stk-price">2,510</td>
-              <td class="stk-chg up">▲ +1.2%</td>
-              <td class="stk-why">Supermicro訂單受惠</td>
-            </tr>
-            <tr>
-              <td><div class="stk-code">2454 聯發科</div><div class="stk-sub">IC設計龍頭</div></td>
-              <td class="stk-price">1,380</td>
-              <td class="stk-chg up">▲ +0.9%</td>
-              <td class="stk-why">資金輪動受惠</td>
-            </tr>
-            <tr>
-              <td><div class="stk-code">3711 日月光</div><div class="stk-sub">晶片封裝龍頭</div></td>
-              <td class="stk-price">198</td>
-              <td class="stk-chg down">▼ -0.8%</td>
-              <td class="stk-why">跟隨台積電回檔</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
+<!-- AI 先進封裝 -->
+<div class="sector-card">
+  <div class="sector-header" style="background: linear-gradient(135deg,#eff6ff,#f0fdf4);">
+    <span class="sector-icon">🤖</span>
+    <div>
+      <div class="sector-name">AI 先進封裝／設備廠</div>
+      <div style="font-size:11px;color:#6b7280;">CoWoS｜FOPLP｜矽光子</div>
     </div>
-
-    <!-- 低軌衛星 -->
-    <div class="industry">
-      <div class="ind-head">
-        <span class="tag t-focus">你的關注族群</span>
-        <span class="ind-title">低軌衛星（LEO）概念股</span>
-      </div>
-      <div class="ind-body">
-        <div class="explain">
-          💡 <strong>什麼是「低軌衛星」？</strong><br>
-          飛行高度僅 550～1,200 公里的衛星，訊號延遲極低，可提供高速網路。SpaceX Starlink、Amazon Kuiper 都是代表。台灣供應商提供通訊模組、天線、<span class="term">射頻元件</span>（負責訊號收發的核心零件）。
-        </div>
-        <div class="ind-desc">景碩（3189）本週宣布<span class="term">私募</span>（向特定法人募資，通常代表擴產/策略布局，是積極訊號）。Amazon Kuiper 進入實際布建階段，台灣供應鏈需求明確。</div>
-        <table class="stk-table">
-          <thead><tr><th>代號 / 名稱</th><th class="r">昨收</th><th class="r">漲跌</th><th class="r">供應鏈角色</th></tr></thead>
-          <tbody>
-            <tr>
-              <td><div class="stk-code">3189 景碩</div><div class="stk-sub">ABF+衛星雙主題</div></td>
-              <td class="stk-price">148</td>
-              <td class="stk-chg up">▲ +2.3%</td>
-              <td class="stk-why">私募宣布，擴產訊號</td>
-            </tr>
-            <tr>
-              <td><div class="stk-code">3042 晶技</div><div class="stk-sub">射頻元件</div></td>
-              <td class="stk-price">135</td>
-              <td class="stk-chg up">▲ +1.8%</td>
-              <td class="stk-why">衛星通訊需求強</td>
-            </tr>
-            <tr>
-              <td><div class="stk-code">2383 台光電</div><div class="stk-sub">高頻高速基板</div></td>
-              <td class="stk-price">760</td>
-              <td class="stk-chg flat">— 持平</td>
-              <td class="stk-why">靜待訂單確認</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-
-    <!-- ABF -->
-    <div class="industry">
-      <div class="ind-head">
-        <span class="tag t-watch">密切追蹤</span>
-        <span class="ind-title">ABF 載板族群</span>
-      </div>
-      <div class="ind-body">
-        <div class="explain">
-          💡 <strong>什麼是「ABF 載板」？</strong><br>
-          晶片和電路板之間需要「橋接板」，ABF 是高階材料，用於高效能 CPU/GPU 封裝。AI 晶片越複雜 → 需要更多、更精密的 ABF 載板。<span class="term">ABF 窄版</span>是新世代更微小化的版本，技術門檻更高，台廠競爭優勢明顯。
-        </div>
-        <div class="ind-desc">AI 需求明確，但短線因台積電族群回檔連帶承壓。景碩私募確認擴產意圖，欣興積極布局新廠產能。</div>
-        <table class="stk-table">
-          <thead><tr><th>代號 / 名稱</th><th class="r">昨收</th><th class="r">漲跌</th><th class="r">供應鏈角色</th></tr></thead>
-          <tbody>
-            <tr>
-              <td><div class="stk-code">3189 景碩</div><div class="stk-sub">ABF窄版先驅</div></td>
-              <td class="stk-price">148</td>
-              <td class="stk-chg up">▲ +2.3%</td>
-              <td class="stk-why">私募擴產訊號</td>
-            </tr>
-            <tr>
-              <td><div class="stk-code">2462 欣興</div><div class="stk-sub">ABF最大廠</div></td>
-              <td class="stk-price">215</td>
-              <td class="stk-chg down">▼ -0.5%</td>
-              <td class="stk-why">短線跟隨大盤</td>
-            </tr>
-            <tr>
-              <td><div class="stk-code">8046 南電</div><div class="stk-sub">高階ABF</div></td>
-              <td class="stk-price">388</td>
-              <td class="stk-chg down">▼ -0.3%</td>
-              <td class="stk-why">靜待法人買進</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-
-    <!-- 設備廠 -->
-    <div class="industry">
-      <div class="ind-head">
-        <span class="tag t-watch">短線承壓</span>
-        <span class="ind-title">台積電相關設備廠</span>
-      </div>
-      <div class="ind-body">
-        <div class="explain">
-          💡 <strong>什麼是「設備廠」？</strong><br>
-          台積電製造晶片需要各種專業機器，這些機器由設備廠供應，包含晶圓研磨、清洗、量測設備等。ASML（荷蘭）是全球最頂端設備廠，ASML 跌，台灣本土設備廠通常連動。台積電擴廠 → 設備廠訂單大增。
-        </div>
-        <div class="ind-desc">ASML 財報後重挫 <span class="term">-4.79%</span>，應用材料、Lam Research 同步走弱，台灣設備廠短線承壓。但台積電 N2（2奈米）擴產計畫明確，中長線訂單能見度仍高。</div>
-        <table class="stk-table">
-          <thead><tr><th>代號 / 名稱</th><th class="r">昨收</th><th class="r">漲跌</th><th class="r">設備類型</th></tr></thead>
-          <tbody>
-            <tr>
-              <td><div class="stk-code">3288 弘塑</div><div class="stk-sub">晶圓清洗設備</div></td>
-              <td class="stk-price">620</td>
-              <td class="stk-chg down">▼ -1.5%</td>
-              <td class="stk-why">跟ASML連動</td>
-            </tr>
-            <tr>
-              <td><div class="stk-code">6289 帆宣</div><div class="stk-sub">廠務整合</div></td>
-              <td class="stk-price">415</td>
-              <td class="stk-chg down">▼ -0.9%</td>
-              <td class="stk-why">外資短線出場</td>
-            </tr>
-            <tr>
-              <td><div class="stk-code">2405 辛耘</div><div class="stk-sub">化學機械研磨</div></td>
-              <td class="stk-price">298</td>
-              <td class="stk-chg flat">— 持平</td>
-              <td class="stk-why">等待擴廠訂單</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-
-    <!-- 黃金 -->
-    <div class="industry">
-      <div class="ind-head">
-        <span class="tag t-gold">黃金趨勢</span>
-        <span class="ind-title">黃金（避險資產）走勢</span>
-      </div>
-      <div class="ind-body">
-        <div class="explain">
-          💡 <strong>黃金與台股的關係？</strong><br>
-          黃金是全球最重要的<strong>避險資產</strong>。市場恐慌時，資金從股市流向黃金。<br>
-          <strong>黃金↑ + VIX↑ = 市場恐慌</strong>，對台股偏空。<br>
-          <strong>黃金高位震盪</strong>（如現在）= 市場焦慮但未恐慌，介於中間。
-        </div>
-        <div style="display:flex;align-items:flex-end;gap:14px;margin-bottom:12px;flex-wrap:wrap;">
-          <div>
-            <div style="font-size:12px;color:var(--dim);margin-bottom:3px;">現貨黃金 XAU/USD</div>
-            <div class="gold-big">$3,325</div>
-            <div class="gold-chg">▲ +0.68% 本週</div>
-          </div>
-          <div style="flex:1;min-width:160px;background:var(--gold-bg);border:1px solid #e0c060;border-radius:8px;padding:11px 13px;font-size:13px;color:#7a5000;line-height:1.7;">
-            <strong>訊號：</strong>黃金處於歷史高位，反映川普關稅 + 美伊局勢的雙重不確定性。尚未出現恐慌性資金大逃離。若突破 $3,500，需警惕台股資金外流。
-          </div>
-        </div>
-        <table class="stk-table">
-          <thead><tr><th>標的</th><th class="r">價格</th><th class="r">漲跌</th><th class="r">說明</th></tr></thead>
-          <tbody>
-            <tr>
-              <td><div class="stk-code">XAU 現貨黃金</div><div class="stk-sub">全球避險首選</div></td>
-              <td class="stk-price" style="color:var(--gold)">$3,325</td>
-              <td class="stk-chg up">▲ +0.68%</td>
-              <td class="stk-why">中度避險情緒</td>
-            </tr>
-            <tr>
-              <td><div class="stk-code">00635U 元大黃金</div><div class="stk-sub">台灣最大黃金ETF</div></td>
-              <td class="stk-price">46.8</td>
-              <td class="stk-chg up">▲ +0.5%</td>
-              <td class="stk-why">跟漲現貨黃金</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-    </div><!-- end card -->
-
-    <div class="disclaimer">📌 以上個股數據為示意參考，實際以當日開盤為準</div>
-  </div><!-- end page0 -->
-
-  <!-- ════════════════════════════ PAGE 1: 全球市場 ════════════════════════════ -->
-  <div class="tab-page" id="page1">
-
-    <div class="card">
-      <div class="card-title">美股指數（4/17 收盤）</div>
-      <div class="index-grid">
-        <div class="idx-card">
-          <div class="idx-name">道瓊工業</div>
-          <div class="idx-val">48,578</div>
-          <div class="idx-chg up">▲ +0.24%</div>
-          <div class="idx-note">藍籌穩健，非科技撐盤</div>
-        </div>
-        <div class="idx-card">
-          <div class="idx-name">S&amp;P 500</div>
-          <div class="idx-val">7,041</div>
-          <div class="idx-chg up">▲ +0.26%</div>
-          <div class="idx-note">⚠️ 連11日收紅，留意過熱</div>
-        </div>
-        <div class="idx-card">
-          <div class="idx-name">那斯達克</div>
-          <div class="idx-val">24,102</div>
-          <div class="idx-chg up">▲ +0.36%</div>
-          <div class="idx-note">AMD漲、台積電ADR跌</div>
-        </div>
-        <div class="idx-card hl">
-          <div class="idx-name">🔑 費城半導體 SOX</div>
-          <div class="idx-val">9,329</div>
-          <div class="idx-chg up">▲ +0.97%</div>
-          <div class="idx-note">台積電風向球，整體收漲但內部分歧</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="card">
-      <div class="card-title">VIX 恐慌指數 ＋ 台幣匯率</div>
-      <div class="vix-row">
-        <div class="vix-num">18.2</div>
-        <div class="vix-bar-wrap">
-          <div class="vix-label">正常偏高（警戒邊緣）</div>
-          <div class="vix-bar"><div class="vix-needle"></div></div>
-          <div class="vix-zones"><span>平靜 &lt;15</span><span>警戒 ~25</span><span>恐慌 &gt;30</span></div>
-        </div>
-      </div>
-      <div class="vix-explain">💡 VIX 代表市場的「恐懼溫度計」。18.2 代表有點擔心但未恐慌。若升破 25，要開始謹慎減碼。</div>
-      <div class="divider"></div>
-      <div style="display:flex;align-items:center;gap:16px;">
-        <div>
-          <div style="font-size:12px;color:var(--dim);margin-bottom:3px;">台幣兌美元（USD/TWD）</div>
-          <div style="font-family:'JetBrains Mono',monospace;font-size:36px;font-weight:700;color:var(--warn)">30.82</div>
-          <div style="font-size:13px;color:var(--muted);margin-top:4px">台幣微貶 → 外資匯入意願下降</div>
-        </div>
-        <div style="flex:1;font-size:13px;color:var(--muted);line-height:1.7">
-          💡 台幣<strong style="color:var(--down)">貶值</strong>（數字變大）→ 外資把錢換成台幣成本增加 → 不利外資大量回流台股。台幣需站回 30.5 以下，才有利外資加碼。
-        </div>
-      </div>
-    </div>
-
-    <!-- 週末外資情緒追蹤 -->
-    <div class="card">
-      <div class="card-title">週末外資情緒追蹤（週六動向）</div>
-      <div class="weekend-box">
-        <strong>❗ 說明：台灣證交所週六不開盤</strong><br>
-        正式「三大法人」數據只有週一至週五。但週六美股期貨、台積電 ADR（在美掛牌）、全球市場仍在交易，這些數字間接反映外資對台股的態度。週日早報追蹤以下替代指標：
-      </div>
-      <div class="adr-grid">
-        <div class="adr-card">
-          <div class="adr-name">台積電 ADR（TSM）</div>
-          <div class="adr-val">$371.13</div>
-          <div class="adr-chg up">▲ +2.42% 盤後反彈</div>
-        </div>
-        <div class="adr-card">
-          <div class="adr-name">那斯達克期貨</div>
-          <div class="adr-val">24,285</div>
-          <div class="adr-chg up">▲ +0.76%</div>
-        </div>
-        <div class="adr-card">
-          <div class="adr-name">S&amp;P 500 期貨</div>
-          <div class="adr-val">7,098</div>
-          <div class="adr-chg up">▲ +0.62%</div>
-        </div>
-        <div class="adr-card">
-          <div class="adr-name">費城半導體期貨</div>
-          <div class="adr-val">9,410</div>
-          <div class="adr-chg up">▲ +0.86%</div>
-        </div>
-      </div>
-      <div class="learn" style="margin-top:12px">
-        <h4>💡 週六外資動向解讀</h4>
-        <p>台積電 ADR 盤後從 -3.1% 反彈至 +2.42%，主因<strong>美伊緊張局勢緩解</strong>，道瓊盤後漲超 540 點。這代表外資對台積電的短線恐慌情緒已快速修復。預估<strong>週一台積電開盤</strong>跌幅將比財報公布當晚預期的更小，或甚至小幅上漲。</p>
-      </div>
-    </div>
-
-    <div class="disclaimer">數據來源：Yahoo Finance、Investing.com · 週末數據為示意參考</div>
-  </div><!-- end page1 -->
-
-  <!-- ════════════════════════════ PAGE 2: 台股 + 法人 ════════════════════════════ -->
-  <div class="tab-page" id="page2">
-
-    <div class="card">
-      <div class="card-title">台股昨日盤勢（4/17 收盤）</div>
-      <div class="taiex-row">
-        <div class="taiex-num">33,087</div>
-        <div class="taiex-meta">
-          <div class="taiex-chg down">▼ -225（-0.68%）</div>
-          <div class="taiex-sub">成交量：約 3,200 億元</div>
-        </div>
-      </div>
-      <div class="check-list">
-        <div class="ck"><span class="ck-no">✕</span><span>三大法人齊賣超 140 億，近一週最大單日賣壓</span></div>
-        <div class="ck"><span class="ck-no">✕</span><span>台積電（2330）收 2,085，ADR 財報後跌 3.1%</span></div>
-        <div class="ck"><span class="ck-ok">✓</span><span>量能未萎縮（3,200億），非恐慌崩跌</span></div>
-        <div class="ck"><span class="ck-ok">✓</span><span>仍在 52週高位附近（最高 35,579），健康調整</span></div>
-      </div>
-      <div class="alert-warn">
-        💬 一句話總結：「謹慎觀望」——台積電財報利多消化完畢，短線等待新方向，低軌衛星、ABF 族群觀察接棒機會。
-      </div>
-    </div>
-
-    <div class="card">
-      <div class="card-title">三大法人籌碼（4/17）</div>
-      <div class="alert-red">
-        ⚡ 三大法人合計賣超 <strong>-140.07 億</strong>，為近期最大單日賣壓
-      </div>
-      <table class="chips">
-        <thead>
-          <tr>
-            <th>法人</th>
-            <th class="r">昨日買賣超</th>
-            <th class="r">近5日</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><div class="c-name">🌍 外資</div><div class="c-sub">影響台股最大的法人</div></td>
-            <td class="c-sell">-20.4億</td>
-            <td style="text-align:right;font-size:13px;color:var(--up)">仍正</td>
-          </tr>
-          <tr>
-            <td><div class="c-name">🏛️ 投信</div><div class="c-sub">台灣本土機構基金</div></td>
-            <td class="c-sell">-84.0億</td>
-            <td style="text-align:right;font-size:13px;color:var(--down)">連賣</td>
-          </tr>
-          <tr>
-            <td><div class="c-name">🏢 自營商</div><div class="c-sub">券商自有資金，最靈敏</div></td>
-            <td class="c-sell">-35.7億</td>
-            <td style="text-align:right;font-size:13px;color:var(--muted)">波動</td>
-          </tr>
-        </tbody>
-      </table>
-      <div class="learn">
-        <h4>💡 新手必懂：三路齊賣不等於崩盤</h4>
-        <p>一天齊賣 = 短線獲利了結。要看<strong>連續 5 天</strong>方向才算確立。目前僅一天，視為「台積電財報後的正常獲利出場」，非台股轉空訊號。重要：台積電 ADR 週六盤後已反彈 +2.42%，週一開盤可能好於預期。</p>
-      </div>
-    </div>
-
-    <div class="disclaimer">數據來源：Yahoo股市、鉅亨網</div>
-  </div><!-- end page2 -->
-
-  <!-- ════════════════════════════ PAGE 3: 地緣政治 ════════════════════════════ -->
-  <div class="tab-page" id="page3">
-
-    <div style="background:var(--warn-bg);border:1px solid #f0d060;border-radius:var(--radius-sm);padding:12px 14px;margin-bottom:14px;font-size:14px;color:var(--warn);line-height:1.6;">
-      ⚡ <strong>為什麼要追蹤地緣政治？</strong><br>
-      <span style="color:var(--muted)">川普、美伊戰爭、關稅政策——這些不只是新聞，它們直接影響台股外資流入、晶片出口管制、油價、VIX，進而牽動你的持股。每日必讀。</span>
-    </div>
-
-    <!-- 川普關稅 -->
-    <div class="event">
-      <div class="ev-head">
-        <div class="ev-dot d-pink"></div>
-        <div class="ev-title">🇺🇸 川普關稅政策 — 本週最新動態</div>
-        <span class="ev-when">持續追蹤</span>
-      </div>
-      <div class="ev-body">
-        <div class="ev-detail">
-          川普持續對多國加徵關稅，並針對半導體、AI 相關硬體提出「國家安全出口管制」考量。台灣出口美國的伺服器、晶片模組可能面臨關稅新規。此外，川普已暗示考慮限制台積電向中國出口先進晶片。<span class="term">關稅</span>：政府對進口商品徵收的稅，相當於讓商品在邊境「繳過路費」，造成商品變貴、貿易萎縮。
-        </div>
-        <div class="impact imp-pink">
-          <strong>📌 對台股的影響 ＋ 你要追蹤的事：</strong><br>
-          ① <strong>直接衝擊：</strong>若台灣伺服器出口被加徵關稅，緯穎、英業達等組裝廠訂單可能縮水，股價承壓。<br>
-          ② <strong>晶片出口管制：</strong>若台積電被要求限制對中出貨，短期財務影響有限（中國占營收約15%），但長線不確定性上升。<br>
-          ③ <strong>追蹤指標：</strong>白宮半導體出口政策公告、台積電法說會（7/16）對中國業務的說明。<br>
-          ④ <strong>你該怎麼做：</strong>關稅消息出現時市場往往反應過度，利空出現後 1–2 週觀察是否回穩，才是布局時機。
-        </div>
-      </div>
-    </div>
-
-    <!-- 美伊戰爭/外交 -->
-    <div class="event">
-      <div class="ev-head">
-        <div class="ev-dot d-red"></div>
-        <div class="ev-title">🇮🇷 美伊外交談判 — 最新進展</div>
-        <span class="ev-when">04/17 最新</span>
-      </div>
-      <div class="ev-body">
-        <div class="ev-detail">
-          伊朗宣布開放特定海域，美伊外交談判出現進展。消息激勵美股道瓊上漲超 540 點，台積電 ADR 盤後反彈 +2.42%。<span class="term">中東地緣政治</span>是全球油價的重要變數——伊朗是全球主要產油國，局勢緊張 → 油價上漲 → 全球通膨上升 → Fed 更難降息 → 台股承壓。
-        </div>
-        <div class="impact imp-yellow">
-          <strong>📌 對台股的影響：</strong><br>
-          ① <strong>短線正面：</strong>談判進展降低油價上行風險，美股情緒好轉，台積電 ADR 反彈，週一台股開盤可能優於預期。<br>
-          ② <strong>需持續追蹤：</strong>談判是否繼續推進？若後續破局，市場可能快速逆轉，油價重新飆升。<br>
-          ③ <strong>油價 ↔ 台股關聯：</strong>油價 &gt; $90/桶 → AI 資料中心電費成本上升 → 壓縮台積電、聯發科利潤空間。<br>
-          ④ <strong>你要追蹤的新聞關鍵字：</strong>「美伊核協議」「伊朗制裁」「布蘭特原油」（油價代號）。
-        </div>
-      </div>
-    </div>
-
-    <!-- Fed 鮑威爾 -->
-    <div class="event">
-      <div class="ev-head">
-        <div class="ev-dot d-yellow"></div>
-        <div class="ev-title">🏦 Fed 鮑威爾 — 降息之路「兩難」</div>
-        <span class="ev-when">本週關注</span>
-      </div>
-      <div class="ev-body">
-        <div class="ev-detail">
-          鮑威爾暗示，川普關稅帶來的通膨壓力使降息路徑更加複雜。<span class="term">Fed（美國聯準會）</span>負責控制美國利率，是全球金融市場最重要的機構。<span class="term">降息</span>讓借錢變便宜，資金更願意流向股票；不降息則相反，高估值科技股承壓。
-        </div>
-        <div class="impact imp-red">
-          <strong>📌 對台股的影響：</strong><br>
-          ① <strong>降息延後</strong> → 高本益比科技股（台積電、聯發科）評價空間受壓，不容易大漲。<br>
-          ② <strong>若 CPI（通膨）數據低於預期</strong>，降息預期重燃，台股科技族群可能急速反彈。<br>
-          ③ <strong>每月追蹤兩個關鍵數據：</strong><br>
-          　・美國 <strong>非農就業報告</strong>（每月第一個週五）<br>
-          　・美國 <strong>CPI</strong>（每月第二或第三週）<br>
-          這兩個數字決定市場對 Fed 的判斷，是台股科技族群最重要的「氣象預報」。
-        </div>
-      </div>
-    </div>
-
-    <!-- 台積電 ADR 財報 -->
-    <div class="event">
-      <div class="ev-head">
-        <div class="ev-dot d-blue"></div>
-        <div class="ev-title">📊 台積電 ADR — 財報後跌 3.1% 的解讀</div>
-        <span class="ev-when">04/17</span>
-      </div>
-      <div class="ev-body">
-        <div class="ev-detail">
-          台積電 Q1 財報優異（3月營收年增45.19%），但公布後股價反跌 3.13%，收 $363.35。這叫<span class="term">「利多出盡」</span>——好消息已在公布前被市場預期並反映在股價，公布當天反而是「賣消息」的時機。盤後因美伊談判消息，ADR 反彈至 +2.42%。
-        </div>
-        <div class="impact imp-blue">
-          <strong>📌 週一台股開盤預期：</strong><br>
-          ① ADR 盤後反彈抵銷了部分財報後的跌幅，週一台積電（2330）開盤跌幅應小於原預期。<br>
-          ② <strong>關鍵支撐價位：2,050 元</strong>（20日均線）。守住 → 多方格局維持；跌破 → 可能測試 2,000 元。<br>
-          ③ <strong>新手學習點：</strong>「利多出盡」是股市常見現象。好公司不等於好股價，買入時機和基本面同樣重要。財報公布後不要追高，等回測支撐再考慮。
-        </div>
-      </div>
-    </div>
-
-    <div class="disclaimer">地緣政治資訊綜合自公開新聞來源，僅供學習參考</div>
-  </div><!-- end page3 -->
-
-  <!-- ════════════════════════════ PAGE 4: 策略＋備忘 ════════════════════════════ -->
-  <div class="tab-page" id="page4">
-
-    <div class="card">
-      <div class="card-title">今日選股篩選條件</div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:14px;">
-        <div style="background:var(--blue-bg);border:1px solid #a8c8f5;border-radius:8px;padding:11px 12px;font-size:13px;color:#1a3870;">
-          <strong>籌碼面</strong><br>外資/投信連買 3 日以上。今日三路齊賣，等待重新買進訊號。
-        </div>
-        <div style="background:var(--purple-bg);border:1px solid #d0b0f5;border-radius:8px;padding:11px 12px;font-size:13px;color:#3a2060;">
-          <strong>基本面</strong><br>本益比 15–25 倍合理，近季 EPS 年增超過 20%。
-        </div>
-        <div style="background:var(--teal-bg);border:1px solid #a0d8d0;border-radius:8px;padding:11px 12px;font-size:13px;color:#0a4040;">
-          <strong>技術面</strong><br>站上 5日、20日均線，量能溫和放大（非追高量）。
-        </div>
-        <div style="background:var(--warn-bg);border:1px solid #f0d060;border-radius:8px;padding:11px 12px;font-size:13px;color:#7a5000;">
-          <strong>產業面</strong><br>優先：低軌衛星、ABF 載板、台積電設備廠。
-        </div>
-      </div>
-
-      <div class="card-title">今日觀察標的</div>
-
-      <div class="pick">
-        <div class="pick-head">
-          <div>
-            <div class="pick-code">3189 景碩 · ABF × 低軌衛星</div>
-            <div class="pick-name">私募宣布，擴產意圖明確</div>
-          </div>
-          <span class="pick-badge">觀察等待</span>
-        </div>
-        <div class="bars">
-          <div class="bar-row"><span class="bar-lbl">籌碼</span><div class="bar-bg"><div class="bar-fill" style="width:55%;background:var(--blue)"></div></div></div>
-          <div class="bar-row"><span class="bar-lbl">基本面</span><div class="bar-bg"><div class="bar-fill" style="width:78%;background:var(--purple)"></div></div></div>
-          <div class="bar-row"><span class="bar-lbl">技術面</span><div class="bar-bg"><div class="bar-fill" style="width:60%;background:var(--teal)"></div></div></div>
-        </div>
-        <div class="pick-why">私募案確認擴產意圖，橫跨 ABF 與低軌衛星兩大主題。短線因大盤回檔有壓，建議等回測支撐後，確認站穩再評估進場點。</div>
-      </div>
-
-      <div class="pick">
-        <div class="pick-head">
-          <div>
-            <div class="pick-code">2330 台積電 · 半導體製造龍頭</div>
-            <div class="pick-name">基本面超強，等待 2,050 支撐確認</div>
-          </div>
-          <span class="pick-badge">等待支撐</span>
-        </div>
-        <div class="bars">
-          <div class="bar-row"><span class="bar-lbl">籌碼</span><div class="bar-bg"><div class="bar-fill" style="width:38%;background:var(--blue)"></div></div></div>
-          <div class="bar-row"><span class="bar-lbl">基本面</span><div class="bar-bg"><div class="bar-fill" style="width:96%;background:var(--purple)"></div></div></div>
-          <div class="bar-row"><span class="bar-lbl">技術面</span><div class="bar-bg"><div class="bar-fill" style="width:50%;background:var(--teal)"></div></div></div>
-        </div>
-        <div class="pick-why">3月營收年增 45.19%，基本面極佳。ADR 盤後已反彈 +2.42%，週一開盤可能好於預期。關鍵支撐：2,050 元。守住後可考慮布局，下個催化劑：7/16 法說會。</div>
-      </div>
-
-      <div style="background:var(--down-bg);border:1px solid #f5b0b5;border-radius:8px;padding:9px 12px;font-size:12px;color:#8a1520;">
-        ⚠️ 以上僅為學習參考，非投資建議。投資前請自行評估風險，必要時諮詢持牌投資顧問。
-      </div>
-    </div>
-
-    <div class="card">
-      <div class="card-title">本週3大關鍵觀察點</div>
-      <div class="memo">
-        <div class="memo-n">1</div>
-        <div>
-          <strong>台積電 2,050 元支撐能否守住</strong>
-          <p>ADR 已盤後反彈 +2.42%，週一開盤可能好於預期。若守住 2,050（20日均線），多方格局維持；跌破則測試 2,000 整數關卡。整個半導體族群都會連動。</p>
-        </div>
-      </div>
-      <div class="memo">
-        <div class="memo-n">2</div>
-        <div>
-          <strong>川普關稅新公告</strong>
-          <p>任何針對半導體、AI 伺服器的新關稅或出口管制，都可能在台股開盤前引發外資調整持倉。週末關注白宮公告，這是目前最大的黑天鵝風險。</p>
-        </div>
-      </div>
-      <div class="memo">
-        <div class="memo-n">3</div>
-        <div>
-          <strong>低軌衛星族群能否接棒領漲</strong>
-          <p>台積電族群調整期間，追蹤景碩私募後續、晶技成交量是否放大，外資是否開始買進衛星概念股。若出現法人買超 + 量能放大，可能是新主軸。</p>
-        </div>
-      </div>
-
-      <div class="strategy-box">
-        <strong>🛡️ 本週操作思路：觀望防守為主</strong>
-        <p>三大法人齊賣 + 川普政策不確定 = 不急追高。等待法人重新買進訊號或台積電守住支撐後再布局。</p>
-      </div>
-
-      <div class="learn">
-        <h4>💡 今日學習：什麼是「本益比（P/E Ratio）」？</h4>
-        <p>
-          <strong>本益比 = 股價 ÷ 每股盈餘（EPS）</strong><br>
-          白話：你花多少元，買到公司每賺 1 元的份額。<br><br>
-          台積電：2,085 ÷ 66（EPS）≈ <strong>本益比 31 倍</strong><br>
-          意思是你花 31 元才換到台積電賺 1 元的機會。<br><br>
-          科技股合理本益比約 15–30 倍，超過 35 倍需謹慎。<strong>一定要跟同類型公司比，不能單看。</strong>
-        </p>
-      </div>
-    </div>
-
-    <div class="disclaimer">台股早報 · 由 Claude AI 協助生成 · 2026年4月19日<br>本早報僅供學習參考，不構成投資建議。股市有風險，投資需謹慎。</div>
-  </div><!-- end page4 -->
-
-</div><!-- tab-slider -->
-</div><!-- tab-viewport -->
-
-<!-- BOTTOM TAB BAR -->
-<nav class="tab-bar" id="tabBar">
-  <div class="tab-item active" onclick="switchTab(0)">
-    <span class="tab-icon">🔥</span>
-    <span class="tab-label">產業情勢</span>
   </div>
-  <div class="tab-item" onclick="switchTab(1)">
-    <span class="tab-icon">🌏</span>
-    <span class="tab-label">全球市場</span>
+  <div class="sector-body">
+    <div class="info-box">
+      <strong>💡 新手說明：什麼是「先進封裝」？</strong>
+      傳統晶片就像一顆獨立的糖，先進封裝是把很多顆糖放進同一個盒子，讓它們傳輸資料更快、更省電。台積電的 CoWoS 技術是 AI 晶片（如輝達 H100）的必備工序，相關設備廠訂單隨之暴增。
+    </div>
+    <div class="sector-desc">
+      台積電法說會（4/16）宣布先進封裝月產能目標擴大，目前只達成約 14~16 萬片，距離 100 萬片目標仍有 6 倍空間，預計 Q3-Q4 將迎來設備拉貨高峰。外資全面上調台積電目標價，AI 需求上修全年美元營收成長超過 30%。
+    </div>
+    <table class="stock-table">
+      <tr>
+        <th>代號</th><th>名稱</th><th>在供應鏈的角色</th><th>關鍵觀察</th>
+      </tr>
+      <tr>
+        <td class="stock-code">2330</td>
+        <td class="stock-name">台積電</td>
+        <td>先進製程龍頭</td>
+        <td>法說後回穩，收 2025 元，Q2 展望樂觀</td>
+      </tr>
+      <tr>
+        <td class="stock-code">3131</td>
+        <td class="stock-name">弘塑</td>
+        <td>封裝設備供應商</td>
+        <td>新入 ETF 成分股，設備拉貨受惠</td>
+      </tr>
+      <tr>
+        <td class="stock-code">6781</td>
+        <td class="stock-name">AES-KY</td>
+        <td>散熱解決方案</td>
+        <td>重返千金俱樂部，AI 散熱需求爆發</td>
+      </tr>
+      <tr>
+        <td class="stock-code">3324</td>
+        <td class="stock-name">雙鴻</td>
+        <td>水冷散熱領導廠</td>
+        <td>受惠水冷需求，股價與營收同步創高</td>
+      </tr>
+    </table>
   </div>
-  <div class="tab-item" onclick="switchTab(2)">
-    <span class="tab-icon">📊</span>
-    <span class="tab-label">台股法人</span>
+</div>
+
+<!-- ABF 載板 -->
+<div class="sector-card">
+  <div class="sector-header" style="background: linear-gradient(135deg,#fff7ed,#fef9c3);">
+    <span class="sector-icon">📦</span>
+    <div>
+      <div class="sector-name">ABF 載板族群</div>
+      <div style="font-size:11px;color:#6b7280;">高階基板｜PCB 升級浪潮</div>
+    </div>
   </div>
-  <div class="tab-item" onclick="switchTab(3)">
-    <span class="tab-icon">🌐</span>
-    <span class="tab-label">地緣政治</span>
+  <div class="sector-body">
+    <div class="info-box">
+      <strong>💡 新手說明：什麼是 ABF 載板？</strong>
+      ABF 載板是連接 CPU/GPU 晶片與電路板的橋樑，就像插座一樣。AI 時代需要更高速傳輸，對高階 ABF 載板需求大增。美系券商估計 2026 年 AI PCB/CCL 材料將季增 10～40%，且下半年還有多輪漲價。
+    </div>
+    <div class="sector-desc">
+      ABF 載板三雄 4/20 全面漲停。美系券商調高台光電（2383）、台燿（6274）、臻鼎-KY（4958）、金像電（2368）目標價。PCB 上游材料族群雙鍵（4764）、國精化（4722）也同步漲停。
+    </div>
+    <table class="stock-table">
+      <tr>
+        <th>代號</th><th>名稱</th><th>角色</th><th>近期動態</th>
+      </tr>
+      <tr>
+        <td class="stock-code">4958</td>
+        <td class="stock-name">臻鼎-KY</td>
+        <td>ABF 載板龍頭</td>
+        <td>4/20 漲停，外資目標價上調</td>
+      </tr>
+      <tr>
+        <td class="stock-code">2383</td>
+        <td class="stock-name">台光電</td>
+        <td>高速 CCL 基板材料</td>
+        <td>CCL 漲價受惠，獲外資加碼</td>
+      </tr>
+      <tr>
+        <td class="stock-code">6274</td>
+        <td class="stock-name">台燿</td>
+        <td>高頻高速板材</td>
+        <td>上櫃 ETF 前十大成分股</td>
+      </tr>
+      <tr>
+        <td class="stock-code">5439</td>
+        <td class="stock-name">高技</td>
+        <td>PCB 鑽孔設備</td>
+        <td>4/20 漲停，設備升級需求旺</td>
+      </tr>
+    </table>
   </div>
-  <div class="tab-item" onclick="switchTab(4)">
-    <span class="tab-icon">🎯</span>
-    <span class="tab-label">策略備忘</span>
+</div>
+
+<!-- 低軌衛星 -->
+<div class="sector-card">
+  <div class="sector-header" style="background: linear-gradient(135deg,#f5f3ff,#ede9fe);">
+    <span class="sector-icon">🛰️</span>
+    <div>
+      <div class="sector-name">低軌衛星概念股</div>
+      <div style="font-size:11px;color:#6b7280;">SpaceX｜Amazon Kuiper｜太空 AI</div>
+    </div>
   </div>
-</nav>
+  <div class="sector-body">
+    <div class="info-box">
+      <strong>💡 新手說明：什麼是低軌衛星？</strong>
+      低軌衛星（LEO）飛行高度僅 200-2000 公里，延遲極低，可提供全球高速網路。SpaceX 星鏈衛星數已超過 1.5 萬顆，V3 代衛星傳輸速度較前代快近 10 倍，帶動台廠 PCB、射頻元件需求升級。SpaceX IPO 計畫目標籌資 750 億美元，進一步強化接單能見度。
+    </div>
+    <div class="sector-desc">
+      SpaceX 規劃百萬顆衛星藍圖，法人估衛星業務今年營收年增 30%。全球最大衛星展 Satellite 2026（3/23）台灣 18 家廠商參戰，台灣供應鏈接單能見度創新高。昇達科（3491）已入選上櫃 ETF 前十大成分股。
+    </div>
+    <table class="stock-table">
+      <tr>
+        <th>代號</th><th>名稱</th><th>在供應鏈的角色</th><th>關鍵觀察</th>
+      </tr>
+      <tr>
+        <td class="stock-code">3491</td>
+        <td class="stock-name">昇達科</td>
+        <td>衛星頻寬元件</td>
+        <td>ETF 前十大成分，衛星頻寬升級受惠</td>
+      </tr>
+      <tr>
+        <td class="stock-code">2313</td>
+        <td class="stock-name">華通</td>
+        <td>衛星 PCB 龍頭</td>
+        <td>衛星板市占優勢，Q2 新產能開出</td>
+      </tr>
+      <tr>
+        <td class="stock-code">6285</td>
+        <td class="stock-name">啟碁</td>
+        <td>地面接收設備</td>
+        <td>主要客戶訂閱數優於預期，高雙位數成長</td>
+      </tr>
+      <tr>
+        <td class="stock-code">2485</td>
+        <td class="stock-name">兆赫</td>
+        <td>射頻元件供應</td>
+        <td>隨衛星發射密度創高，訂單持續放量</td>
+      </tr>
+    </table>
+  </div>
+</div>
 
-<script>
-const TABS = 5;
-let current = 0;
-let startX = 0, startY = 0, dragging = false;
+<!-- ====== SECTION 2: 全球市場溫度計 ====== -->
+<div class="section-title">
+  <span class="icon">🌏</span>
+  <h2>全球市場溫度計</h2>
+  <span class="badge">美股 4/17</span>
+</div>
 
-const slider = document.getElementById('tabSlider');
-const tabItems = document.querySelectorAll('.tab-item');
-const indicator = document.getElementById('tabIndicator');
-const viewport = document.getElementById('tabViewport');
+<div class="card">
+  <div class="card-title">美股四大指數（週五 4/17 收盤）</div>
+  <div class="index-grid">
+    <div class="index-box">
+      <div class="name">道瓊</div>
+      <div class="value num-up">49,447</div>
+      <div class="change num-up">📈 +1.79%</div>
+    </div>
+    <div class="index-box">
+      <div class="name">S&P 500</div>
+      <div class="value num-up">7,126</div>
+      <div class="change num-up">📈 +1.20%</div>
+    </div>
+    <div class="index-box">
+      <div class="name">那斯達克</div>
+      <div class="value num-up">24,468</div>
+      <div class="change num-up">📈 +1.52%</div>
+    </div>
+    <div class="index-box" style="border: 1.5px solid #bfdbfe; background: var(--accent-light);">
+      <div class="name" style="color:var(--accent);">⭐ SOX 費半</div>
+      <div class="value num-up">9,556</div>
+      <div class="change num-up">📈 +2.43%</div>
+    </div>
+  </div>
 
-function updateIndicator(idx) {
-  const w = window.innerWidth / TABS;
-  indicator.style.width = w + 'px';
-  indicator.style.transform = 'translateX(' + (w * idx) + 'px)';
-}
+  <div style="margin-top:12px; padding:10px 12px; background:#f8fafc; border-radius:8px; font-size:12px; color: var(--text-sub); line-height:1.8;">
+    📌 <strong>這意味著什麼？</strong> 那斯達克已連續 13 個交易日收紅（1992 年以來最長），S&P 500 首度站上 7,100 點整數關卡。費城半導體連 8 個交易日創收盤新高。主因：<strong>伊朗同意開放荷莫茲海峽、以色列與黎巴嫩達成停火</strong>，中東緊張情勢明顯緩和，資金大力回流科技股。對今日台股來說，<span class="num-up">有力的正面帶動</span>，尤其是半導體族群。
+  </div>
+</div>
 
-function switchTab(idx, animate) {
-  current = Math.max(0, Math.min(TABS - 1, idx));
-  slider.style.transition = animate === false ? 'none' : 'transform 0.32s cubic-bezier(0.4,0,0.2,1)';
-  slider.style.transform = 'translateX(-' + (current * 100) + 'vw)';
-  tabItems.forEach((t, i) => t.classList.toggle('active', i === current));
-  updateIndicator(current);
-}
+<div class="card">
+  <div class="card-title">台幣匯率 ＋ VIX 恐慌指數</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+    <div>
+      <div style="font-size:11px;color:var(--text-sub);margin-bottom:4px;">新台幣兌美元（4/20）</div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:22px;font-weight:700;color:var(--green);">31.531</div>
+      <div style="font-size:12px;color:var(--green);">📈 台幣升值，盤中最高 31.474</div>
+      <div style="font-size:11px;color:var(--text-sub);margin-top:4px;">美元指數回落至 97 價位，非美貨幣反彈</div>
+    </div>
+    <div>
+      <div style="font-size:11px;color:var(--text-sub);margin-bottom:4px;">VIX 恐慌指數（參考）</div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:22px;font-weight:700;color:var(--text-main);">~16</div>
+      <div style="font-size:12px;color:var(--yellow);">⚠️ 正常區間，略偏謹慎</div>
+      <div style="font-size:11px;color:var(--text-sub);margin-top:4px;">市場對中東談判反覆保持警戒</div>
+    </div>
+  </div>
+  <div class="vix-meter" style="margin-top:12px;">
+    <div style="font-size:11px;color:var(--text-sub);margin-bottom:6px;">VIX 警戒區間判斷</div>
+    <div class="vix-bar-track">
+      <div class="vix-needle" style="left:32%;"></div>
+    </div>
+    <div class="vix-labels">
+      <span>平靜 (&lt;15)</span>
+      <span>正常 (15~20)</span>
+      <span>警戒 (20~30)</span>
+      <span>恐慌 (&gt;30)</span>
+    </div>
+  </div>
+  <div style="margin-top:10px;font-size:12px;color:var(--text-sub);">
+    💡 <strong>台幣升值對台股的影響：</strong>台幣升值代表外資持續匯入，外資對台股仍有信心。但台幣過強也會讓台灣出口廠商獲利縮水，需留意出口相關股（如面板、鋼鐵）可能受壓。
+  </div>
+</div>
 
-// Touch swipe
-viewport.addEventListener('touchstart', e => {
-  startX = e.touches[0].clientX;
-  startY = e.touches[0].clientY;
-  dragging = true;
-}, { passive: true });
+<!-- 黃金區塊 -->
+<div class="card">
+  <div class="card-title">⭐ 黃金追蹤（必要指標）</div>
+  <div class="gold-box">
+    <strong style="color:var(--gold);font-size:13px;">🥇 XAU/USD 黃金現貨（4/21）</strong>
+    <div style="display:flex;align-items:baseline;gap:8px;margin:6px 0;">
+      <span style="font-family:'JetBrains Mono',monospace;font-size:28px;font-weight:700;color:#92400e;">$4,829</span>
+      <span style="font-size:13px;color:var(--text-sub);">/ 盎司</span>
+    </div>
+    <div style="font-size:12px;line-height:1.8;">
+      黃金從歷史高點（$5,595，1/29）大幅回落，在美伊緊張情勢緩和後避險需求下降，但仍維持 $4,700～$4,850 區間。台灣黃金ETF（00635U 元大黃金）可追蹤金價走勢。<br>
+      <span style="color:#78350f;">📌 <strong>對台股意義：</strong></span>黃金下跌但未崩潰，代表市場對地緣政治仍有警覺性，但整體偏向風險偏好回升，有利台股電子股繼續走揚。
+    </div>
+  </div>
+</div>
 
-viewport.addEventListener('touchmove', e => {
-  if (!dragging) return;
-  const dx = e.touches[0].clientX - startX;
-  const dy = e.touches[0].clientY - startY;
-  if (Math.abs(dy) > Math.abs(dx) + 10) { dragging = false; return; }
-  const base = -current * window.innerWidth;
-  slider.style.transition = 'none';
-  slider.style.transform = 'translateX(' + (base + dx) + 'px)';
-}, { passive: true });
+<!-- ====== SECTION 3: 台股昨日盤勢 ====== -->
+<div class="section-title">
+  <span class="icon">📊</span>
+  <h2>台股昨日盤勢解析</h2>
+  <span class="badge">4/20 收盤</span>
+</div>
 
-viewport.addEventListener('touchend', e => {
-  if (!dragging) return;
-  dragging = false;
-  const dx = e.changedTouches[0].clientX - startX;
-  if (Math.abs(dx) > 50) {
-    switchTab(dx < 0 ? current + 1 : current - 1);
-  } else {
-    switchTab(current);
-  }
-});
+<div class="card">
+  <div class="taiex-main">
+    <div style="font-size:12px;color:var(--text-sub);margin-bottom:4px;">加權指數 · 4月20日收盤</div>
+    <div class="taiex-value">36,958</div>
+    <div><span class="taiex-change up-bg">📈 +154.46 (+0.42%)</span></div>
+    <div style="margin-top:8px;font-size:12px;color:var(--text-sub);">成交量：約 9,000 億元｜盤中最高 37,344.50（創歷史新高）</div>
+    <div class="sentiment-bar" style="justify-content:center;">
+      <span class="sentiment-label">市場情緒：</span>
+      <span class="sentiment-tag up-bg">🟢 樂觀但謹慎</span>
+    </div>
+  </div>
 
-// Adjust for banner height
-function adjustLayout() {
-  const banner = document.getElementById('moodBanner');
-  const bh = banner.offsetHeight;
-  const hh = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--header-height'));
-  document.querySelectorAll('.tab-page').forEach(p => {
-    p.style.paddingTop = (hh + bh + 8) + 'px';
-  });
-  updateIndicator(current);
-}
+  <div style="font-size:13px;line-height:1.8;margin-bottom:12px;">
+    <strong>📍 多空訊號解讀（新手版）：</strong><br>
+    台股昨天像搭雲霄飛車，早盤快速攻上歷史新高 37,344 點，但下午台積電突然出現大量賣單，收在 2025 元（小跌 5 元），帶動指數從高點拉回，最終收在 36,958 點。<br><br>
+    <span class="signal signal-bull">✅ 多方訊號</span>&nbsp;盤中新高代表資金充裕、多頭仍在<br>
+    <span class="signal signal-caution" style="margin-top:4px;">⚠️ 謹慎訊號</span>&nbsp;台積電高點出現調節，短線乖離過大需注意
+  </div>
 
-window.addEventListener('resize', adjustLayout);
-adjustLayout();
-switchTab(0, false);
-</script>
+  <div style="background:var(--bg);border-radius:8px;padding:12px;font-size:12px;line-height:1.8;">
+    <strong>🔥 昨日重點族群表現：</strong>
+    <br>💪 <strong>強勢族群：</strong>ABF 載板（臻鼎、高技漲停）、散熱（雙鴻、健策）、記憶體（宇瞻漲停）、上櫃中小型股（OTC 指數漲 3%，連十紅）
+    <br>😬 <strong>相對弱勢：</strong>台積電（法說後調節壓力）、面板雙虎（外資調節）
+    <br>🌟 <strong>亮點個股：</strong>聯電大漲 7.53%至接近 80 元，寫 25 年 7 個月新高，爆出 13 萬張大量！
+  </div>
+</div>
+
+<!-- ====== SECTION 4: 三大法人 ====== -->
+<div class="section-title">
+  <span class="icon">🏦</span>
+  <h2>三大法人籌碼追蹤</h2>
+  <span class="badge">4/17 週五數據</span>
+</div>
+
+<div class="card">
+  <div class="info-box" style="margin-top:0;">
+    <strong>💡 新手說明：為什麼法人動向重要？</strong>
+    外資每天買賣台股金額高達數百億元，是台股的最大玩家。外資「連續買超」通常代表股票後市看俏；若外資突然大賣，股票往往承壓。投信買超多為散戶跟進訊號，自營商則較複雜（有避險交易）。
+  </div>
+  <table class="inst-table">
+    <tr>
+      <th>法人</th>
+      <th>週五買賣超</th>
+      <th>上週合計</th>
+      <th>解讀</th>
+    </tr>
+    <tr>
+      <td><span class="inst-name">🌍 外資</span></td>
+      <td class="num-down">賣超 20.3億</td>
+      <td class="num-up">買超 1,500億</td>
+      <td style="font-size:12px;">法說後獲利了結，但上週整體仍是大買家</td>
+    </tr>
+    <tr>
+      <td><span class="inst-name">🏛️ 投信</span></td>
+      <td class="num-down">賣超 84億</td>
+      <td class="num-down">偏賣超</td>
+      <td style="font-size:12px;">短線獲利了結，台積電法說後調節</td>
+    </tr>
+    <tr>
+      <td><span class="inst-name">🏢 自營商</span></td>
+      <td class="num-down">賣超 35.6億</td>
+      <td>—</td>
+      <td style="font-size:12px;">高檔避險操作，後續可觀察</td>
+    </tr>
+  </table>
+
+  <div style="margin-top:12px;padding:10px;background:var(--bg);border-radius:8px;font-size:12px;color:var(--text-sub);">
+    📌 <strong>重要背景：</strong>上週（4/14-4/17）外資在集中市場合計買超 <strong>1,500.47 億元</strong>，買超台塑（1301）14.77 萬張最多；賣超旺宏（2337）3.88 萬張最多。整體仍是淨買入態勢，外資對台股態度積極。
+    <br><br>
+    📌 <strong>金管會新政策：</strong>金管會最快本週對外發函，未來外資股東可直接領取 <strong>美元股利</strong>，不必再轉換新台幣。此舉有助降低匯率波動，也可能吸引更多外資長期持有台股！
+  </div>
+</div>
+
+<!-- ====== SECTION 5: 策略選股框架 ====== -->
+<div class="section-title">
+  <span class="icon">🎯</span>
+  <h2>策略選股框架</h2>
+  <span class="badge">今日參考</span>
+</div>
+
+<div class="card">
+  <div class="card-title">篩選邏輯</div>
+  <div class="strategy-grid">
+    <div class="filter-box">
+      <div class="filter-title">📊 籌碼面</div>
+      <div class="filter-body">外資或投信連續買超 3 日以上，並非因「漲多」而追買</div>
+    </div>
+    <div class="filter-box">
+      <div class="filter-title">💰 基本面</div>
+      <div class="filter-body">本益比在合理範圍，科技股參考 15~25 倍，有業績撐腰</div>
+    </div>
+    <div class="filter-box">
+      <div class="filter-title">📈 技術面</div>
+      <div class="filter-body">站上 5 日、20 日均線，成交量放大，不宜追高過乖離</div>
+    </div>
+    <div class="filter-box">
+      <div class="filter-title">🔭 產業面</div>
+      <div class="filter-body">符合 AI、ABF、封裝、低軌衛星主流方向，有法人加持</div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-title">今日建議觀察標的（3~5 檔）</div>
+
+  <div class="watchlist-item">
+    <div class="wl-code">2303<br>聯電</div>
+    <div>
+      <div class="wl-name">聯電 United Microelectronics</div>
+      <div class="wl-reason">4/20 大漲 7.53%，創 25 年 7 個月新高，爆 13 萬張大量。受惠矽光子題材＋漲價預期，4/29 法說會即將登場。量大表示資金認同，若法說利多，有機會繼續走揚。建議法說前觀察籌碼動向。</div>
+    </div>
+    <div class="wl-score"><span class="wl-label signal-bull">⭐ 高度關注</span></div>
+  </div>
+
+  <div class="watchlist-item">
+    <div class="wl-code">3491<br>昇達科</div>
+    <div>
+      <div class="wl-name">昇達科 Senao Networks</div>
+      <div class="wl-reason">低軌衛星核心概念股，已入選上櫃 ETF 前十大成分，衛星頻寬升級帶動元件用量增加。SpaceX IPO 題材持續發酵，中長線訂單能見度高。</div>
+    </div>
+    <div class="wl-score"><span class="wl-label signal-bull">⭐ 持續追蹤</span></div>
+  </div>
+
+  <div class="watchlist-item">
+    <div class="wl-code">4958<br>臻鼎-KY</div>
+    <div>
+      <div class="wl-name">臻鼎-KY Tripod Technology</div>
+      <div class="wl-reason">ABF 載板龍頭，4/20 漲停，美系券商上調目標價。CCL/PCB 漲價浪潮持續，2026 年季增 10~40%。籌碼面外資調高評等，基本面有支撐。</div>
+    </div>
+    <div class="wl-score"><span class="wl-label signal-bull">💼 中長線布局</span></div>
+  </div>
+
+  <div class="watchlist-item">
+    <div class="wl-code">2308<br>台達電</div>
+    <div>
+      <div class="wl-name">台達電 Delta Electronics</div>
+      <div class="wl-reason">外資最新報告正面評價，本週法說會即將登場（本週至 4 月底）。電源管理龍頭，受惠 AI 資料中心電力需求爆發。法說前可觀察外資動向。</div>
+    </div>
+    <div class="wl-score"><span class="wl-label signal-caution">📅 法說前觀察</span></div>
+  </div>
+
+  <div class="watchlist-item">
+    <div class="wl-code">2454<br>聯發科</div>
+    <div>
+      <div class="wl-name">聯發科 MediaTek</div>
+      <div class="wl-reason">4/20 上漲 35 元至 1960 元，本月底有法說會。AI 晶片布局加速，TSMC 先進製程客戶，為半導體族群輪動受惠者。若台積電高點整理，資金可能轉進聯發科。</div>
+    </div>
+    <div class="wl-score"><span class="wl-label signal-bull">🔄 輪動注意</span></div>
+  </div>
+
+  <div style="margin-top:12px;padding:10px;background:#fef3c7;border-radius:8px;font-size:11px;color:#78350f;">
+    ⚠️ <strong>免責聲明：</strong>以上標的為學習參考用途，非投資建議。股市有風險，請自行評估風險承擔能力。投資前請充分研究，並考慮與專業人士諮詢。
+  </div>
+</div>
+
+<!-- ====== SECTION 6: 投資備忘錄 ====== -->
+<div class="section-title">
+  <span class="icon">📝</span>
+  <h2>投資備忘錄</h2>
+  <span class="badge">新手必看</span>
+</div>
+
+<div class="card">
+  <div class="card-title">今日市場 3 個關鍵觀察點</div>
+  <div class="memo-row">
+    <div class="memo-num">1</div>
+    <div class="memo-text"><strong>美伊談判進展</strong>：美伊停火協議週三（4/22）到期，巴基斯坦伊斯蘭瑪巴德第二輪和平談判預計週一（4/21）晚間啟動。川普稱協議概念已完成，但伊朗否認談判計畫，局勢仍存在不確定性。若談判破局→避險情緒升溫，台股可能下壓；若有突破→市場繼續狂歡。</div>
+  </div>
+  <div class="memo-row">
+    <div class="memo-num">2</div>
+    <div class="memo-text"><strong>台積電籌碼動向</strong>：法說後台積電在 2025 元附近震盪，外資已全面上調目標價。短線「消化調節賣壓」完成後，下一波多頭能否再啟動取決於今日是否回穩站回 2050 元。觀察重點：今日外資是否由賣轉買台積電。</div>
+  </div>
+  <div class="memo-row">
+    <div class="memo-num">3</div>
+    <div class="memo-text"><strong>上櫃中小型股持續強勢</strong>：上櫃指數連 10 個交易日收紅，創歷史新高。資金從台積電分散到 ABF、散熱、衛星、記憶體等中小型題材股。注意：「輪動」行情意味資金仍在市場，但要選對族群，不要追高漲停板後第二天的個股。</div>
+  </div>
+</div>
+
+<div class="card">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+    <div>
+      <div class="card-title">今日學習重點</div>
+      <div style="font-size:12px;line-height:1.8;color:var(--text-sub);">
+        <strong style="color:var(--text-main);">📚 什麼是「乖離率」？</strong><br>
+        乖離率是股價偏離均線的程度。例如台股大盤比 60 日均線高太多（正乖離過大），就代表「漲太急」，修正風險提高。目前台股大盤與季線正乖離過大，建議不要滿倉追進，分批布局更安全！
+      </div>
+    </div>
+    <div>
+      <div class="card-title">操作思路建議</div>
+      <div style="text-align:center;margin:8px 0;">
+        <span class="sentiment-tag" style="background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe;font-size:13px;padding:6px 16px;">🔄 觀望 ＋ 分批布局</span>
+      </div>
+      <div style="font-size:12px;line-height:1.8;color:var(--text-sub);">
+        短線漲多、美伊談判未定，建議<strong>不要一次全押</strong>，可分 2~3 次買進。趁回檔時在支撐區間低接，是比追高更好的策略。
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ====== SECTION 7: 重要事件 ====== -->
+<div class="section-title">
+  <span class="icon">📅</span>
+  <h2>重要事件深度解析</h2>
+  <span class="badge">本週必知</span>
+</div>
+
+<!-- Event 1 -->
+<div class="event-card">
+  <div class="event-header">
+    <span class="event-date">4/16 已發生</span>
+    <span class="event-title-text">🏭 台積電 Q1 法說會：EPS 22.08元，年增近 6 成</span>
+  </div>
+  <div class="event-body">
+    台積電 4/16 召開第一季法說會，Q1 EPS 22.08 元，年增近 60%，遠超市場預期。董事長魏哲家宣布：①全年美元營收成長超過 30%（上調自原先 30%）②第二季營收有望超過 1.26 兆元，季增約 10%；③先進封裝產能持續大幅擴充，將在台南、美國、日本三地再加建 3 奈米廠。AI 需求從生成式 AI 進化到「代理型 AI（Agentic AI）」，算力需求持續爆發。
+    <div class="impact-box">
+      <strong>📊 對股市的影響</strong>
+      <strong>短線：</strong>法說後 ADR 重挫 3.13%（獲利了結），4/17 台股現股下跌 45 元至 2040 元；4/20 回穩，但尾盤出現賣壓再收 2025 元。短線震盪整理。<br>
+      <strong>中長線：</strong>外資全面上調台積電目標價，AI 長期需求明確，建議逢盤中回檔分批布局。需追蹤：台積電是否站回 2050 元以上，以確認多頭走勢延續。
+    </div>
+  </div>
+</div>
+
+<!-- Event 2 -->
+<div class="event-card">
+  <div class="event-header">
+    <span class="event-date" style="background:#fff1f2;color:#e11d48;">⚠️ 4/22 到期</span>
+    <span class="event-title-text">🌍 美伊停火談判：協議週三到期，第二輪談判今晚啟動</span>
+  </div>
+  <div class="event-body">
+    美伊停火協議預計 4/22（週三）到期，今晚（4/21）巴基斯坦伊斯蘭瑪巴德將啟動第二輪和平談判。川普稱「協議概念已完成」但伊朗官方否認談判。4/20 美軍在阿曼灣扣押伊朗貨船，伊朗警告報復。市場對此事件仍保持高度警戒。
+    <div class="impact-box">
+      <strong>📊 對股市的影響</strong>
+      <strong>短線：</strong>若談判破局→油價飆升→通膨疑慮→全球股市下壓，台股可能回測 36,000 點支撐。若順利延長停火→資金繼續回流風險資產，台股挑戰 38,000 點。<br>
+      <strong>需追蹤：</strong>WTI 原油價格（偏高不利台股）、VIX 恐慌指數是否升破 20、美元指數是否回升。
+    </div>
+  </div>
+</div>
+
+<!-- Event 3 -->
+<div class="event-card">
+  <div class="event-header">
+    <span class="event-date" style="background:#f0fdf4;color:#15803d;">📅 本週至4月底</span>
+    <span class="event-title-text">🎙️ 重量級法說會接力：聯電、台達電、聯發科等</span>
+  </div>
+  <div class="event-body">
+    本週至 4 月底，以下重量級科技大廠將陸續召開法說會，是影響台股方向的關鍵事件：
+    <br><br>
+    📌 <strong>聯電（2303）：4/29 法說</strong> — 矽光子題材加持，本週已強漲，法說前後可能出現消息面行情<br>
+    📌 <strong>台達電（2308）：本週</strong> — AI 資料中心電源管理龍頭，外資最新正面評價<br>
+    📌 <strong>友達（2409）：本週</strong> — CPO 矽光子轉型，非顯示業務占比達四成<br>
+    📌 <strong>聯發科（2454）：4月底</strong> — AI 晶片布局，月底前法說<br>
+    📌 <strong>瑞昱（2379）：4月底</strong> — 網通晶片龍頭，高速傳輸受惠者
+    <div class="impact-box">
+      <strong>📊 如何利用法說會行情？</strong>
+      法說會前：股價往往因「期待」而上漲，若你在消息發布前才買入，通常是追高。<br>
+      法說會後：若結果「優於預期」→股價繼續衝；若「符合預期」→可能獲利了結下跌（參考台積電）。<br>
+      建議：在法說前 1~2 週觀察籌碼面，法人連續買超的通常勝率較高。
+    </div>
+  </div>
+</div>
+
+<!-- Event 4 -->
+<div class="event-card">
+  <div class="event-header">
+    <span class="event-date" style="background:#eff6ff;color:#1d4ed8;">🆕 本週新政</span>
+    <span class="event-title-text">💵 金管會：外資股東可直接領美元股利</span>
+  </div>
+  <div class="event-body">
+    金管會最快本週正式發函，上市櫃公司外資股東未來可直接收到美元股利，不須再換成新台幣。由於台積電等龍頭股外資持股比例高達 70%，這一政策可有效降低外資匯回時造成的匯率波動，也有助吸引更多外資長期持有台股。
+    <div class="impact-box">
+      <strong>📊 對股市的影響</strong>
+      <strong>中長線正面：</strong>降低外資匯率風險，有助外資更願意長期持有台灣高殖利率股票。除息旺季（7~9月）前，可留意具高殖利率的台積電、台達電等。台幣也因此波動可能略微縮小。
+    </div>
+  </div>
+</div>
+
+<!-- DISCLAIMER -->
+<div class="disclaimer">
+  本早報為教學與資訊參考用途，所有資料來源於公開市場資訊，數據以實際成交為準。內容不構成任何投資建議。股市有風險，投資需謹慎，請在充分了解風險的情況下做出獨立投資決策。<br>
+  台股早報 · Claude AI 輔助整理 · 2026年4月21日
+</div>
+
+</div><!-- /container -->
 </body>
 </html>
